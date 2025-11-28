@@ -32,5 +32,10 @@
   "name": "with-prisma",
   "dependencies": {
     "@prisma/client": "latest"
-  }
+  },
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/AniruddhaM18/tictactoe.git",
+  "author": "Aniruddha <aniruddhamaradwar9@gmail.com>",
+  "license": "MIT"
 }
